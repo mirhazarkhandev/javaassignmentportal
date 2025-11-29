@@ -1,0 +1,5 @@
+{
+  "name": "Java Assignments Portal",
+  "description": "A high-performance, animated immersive web application for viewing and submitting Java coursework, featuring GSAP animations and a custom IDE-like workspace.",
+  "requestFramePermissions": []
+}
